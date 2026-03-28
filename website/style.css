@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f3f3f3;
+}
+
+header {
+    background: #131921;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header input {
+    width: 40%;
+    padding: 5px;
+}
+
+.banner {
+    background: orange;
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+}
+
+button {
+    background: orange;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
